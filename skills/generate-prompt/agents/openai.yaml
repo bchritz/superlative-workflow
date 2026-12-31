@@ -1,0 +1,14 @@
+interface:
+  display_name: Generate Prompt
+  short_description: Turn pasted Jira tickets into actionable coding prompts
+  default_prompt: Use $generate-prompt to generate an outcome-driven coding prompt
+    from the Jira details pasted below.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
